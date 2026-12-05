@@ -21,11 +21,19 @@ A Windows Forms desktop application (C#) that manages a small vehicle rental fle
 | Search result (for example "bike") | `screenshot-4-search.png` |
 | Rental quote | `screenshot-5-quote.png` |
 
-![Main screen](screenshot-1-main.png)
-![Add vehicle](screenshot-2-add.png)
-![Error message](screenshot-3-error.png)
-![Search](screenshot-4-search.png)
-![Quote](screenshot-5-quote.png)
+## Screenshots
+
+### 1. Main Screen
+![Main Screen](Main.png)
+
+### 2. Add Vehicle
+![Add Vehicle](Add.png)
+
+### 3. Error Message
+![Error Message](Validation.png)
+
+### 4. Rental Quote
+![Rental Quote](Quote.png)
 
 ---
 
