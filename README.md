@@ -10,16 +10,7 @@ A Windows Forms desktop application (C#) that manages a small vehicle rental fle
 ---
 
 ## Screenshots
-
-> Put your own screenshots in the repository with these file names.
-
-| Screen | File |
-|---|---|
-| Main screen with the starting 7 vehicles | `screenshot-1-main.png` |
-| Adding a vehicle | `screenshot-2-add.png` |
-| Validation / duplicate error message | `screenshot-3-error.png` |
-| Search result (for example "bike") | `screenshot-4-search.png` |
-| Rental quote | `screenshot-5-quote.png` |
+The following screenshots demonstrate the main features and functionalities of the Vehicle Rental Fleet Manager application.
 
 ## Screenshots
 
@@ -106,6 +97,9 @@ Form1 (Windows Form)
 | `schema.sql` | Database schema of the data model |
 | `README.md` | This file |
 
+| `.csproj` | C# project configuration |
+| `.sln` | Visual Studio solution file |
+
 ## Database schema
 
 The program keeps its data in memory, so there is no live database. The relational equivalent of the data model is in [`schema.sql`](schema.sql): one `Vehicles` table with a `VehicleType` column (`Car` or `Bike`), `Seats` for cars and `EngineCC` for bikes, plus `CHECK` constraints for the same rules the classes enforce.
@@ -121,14 +115,15 @@ The program keeps its data in memory, so there is no live database. The relation
 | EngineCC | INT | Only for Bike, 50 to 2000 |
 
 ## How to run
+**Requirements:** Windows and Visual Studio 2022 or later with the .NET desktop development workload.
 
-**Requirements:** Windows, Visual Studio 2022 or later with the *.NET desktop development* workload.
+1. Download or clone this GitHub repository.
+2. Open the solution file (`.sln`) in Visual Studio.
+3. Build the project.
+4. Run the application using Visual Studio.
 
-1. Create a new **Windows Forms App** project in Visual Studio (C#).
-2. Copy all `.cs` files from this repository into the project (replace the default `Form1.cs`, `Form1.Designer.cs`, `Program.cs`). Keep the namespace the same as your project name, or change `Lab06_24_59783_3_i` in every file.
-3. Press **F5**.
+The application opens with 7 starting vehicles (5 available).
 
-The form opens with 7 starting vehicles (5 available).
 
 ## Test cases
 
